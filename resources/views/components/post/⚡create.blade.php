@@ -30,13 +30,13 @@ new class extends Component
                 placeholder="Enter post title..."
                 wire:model="form.title"
                 class="dark:bg-zinc-900" />
-            <flux:textarea wire:model="form.content" label="Conteúdo" rows="6" required />
+            <flux:textarea wire:model="form.content" label="Conteúdo" rows="7" required />
 
             <div class="flex justify-end gap-3">
                 <flux:modal.close>
-                    <flux:button type="button" variant="ghost">Cancelar</flux:button>
+                    <flux:button type="button" variant="ghost">Cancelarar</flux:button>
                 </flux:modal.close>
-                <flux:button type="submit" variant="primary">Publicar</flux:button>
+                <flux:button type="submit" variant="primary">Publicarar</flux:button>
             </div>
             
         </form>
